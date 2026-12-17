@@ -41,7 +41,7 @@ The repository structure is based on [Cookiecutter Data Science](https://cookiec
 ## Contributors
 
 - Lien Reyserhove
-- Candida Vale
+- Candida G. Vale
 
 ## License 
 
