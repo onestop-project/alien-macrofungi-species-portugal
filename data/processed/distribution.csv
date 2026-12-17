@@ -1,0 +1,18 @@
+taxonID,locality,countryCode,occurrenceStatus,establishmentMeans,degreeOfEstablishment,pathway,eventDate,source,occurrenceRemarks
+alien-fungi-portugal-1,Mainland,PT,present,introduced,established,transportStowaway,2021/2025,https://www.inaturalist.org/observations/98753287|https://www.inaturalist.org/observations/327835466,
+alien-fungi-portugal-10,Mainland,PT,present,introduced,invasive,transportStowaway,2006/2025,https://www.inaturalist.org/observations/140647035|https://www.inaturalist.org/observations/328483190,
+alien-fungi-portugal-11,Azores,PT,present,introduced,colonising,transportStowaway,2019/2025,https://www.inaturalist.org/observations/36241009|https://www.inaturalist.org/observations/326179880,
+alien-fungi-portugal-12,Madeira,PT,present,introduced,colonising,transportStowaway,2020/2025,https://www.inaturalist.org/observations/65074238|https://www.inaturalist.org/observations/263240188,
+alien-fungi-portugal-13,Mainland,PT,present,introduced,reproducing,transportStowaway,2007/2025,https://observation.org/photos/62038778/,
+alien-fungi-portugal-14,Azores,PT,present,uncertain,reproducing,transportStowaway,2025/2025,https://www.inaturalist.org/observations/318498108,
+alien-fungi-portugal-15,Madeira,PT,present,uncertain,cultivated,transportStowaway,2023/2023,https://www.inaturalist.org/observations?place_id=7291&subview=table&taxon_id=85398,
+alien-fungi-portugal-16,Mainland,PT,present,introduced,cultivated,agriculture,2010/2025,"COGUMELOS EM PORTUGAL – Tradição e Novas Abordagens.  2020. Caderno Técnico nº 6. Silva Lusitana, INIAV,IP. ISBN 978-972-579-056-4. https://www.iniav.pt/divulgacao/publicacoes-bd/publicacoes-silva-lusitana/cogumelos-em-portugal-tradicao-e-novas-abordagens-caderno-tecnico-n-6",
+alien-fungi-portugal-17,Mainland,PT,present,introduced,established,contaminantOnPlants,2018/2025,https://www.gbif.org/occurrence/4023448536,
+alien-fungi-portugal-2,Mainland,PT,present,introduced,established,parasitesOnAnimals,2005/,10.1111/j.1461-0248.2009.01434.x|10.3897/neobiota.89.105994,
+alien-fungi-portugal-3,Mainland,PT,present,introduced,colonising,transportStowaway,2009/2025,https://observation.org/observation/262654447|https://www.inaturalist.org/observations/325548003,
+alien-fungi-portugal-4,Mainland,PT,present,introduced,established,contaminantOnPlants,2020/2025,https://www.inaturalist.org/observations/42523172|https://www.inaturalist.org/observations/263202847,
+alien-fungi-portugal-5,Mainland,PT,present,introduced,reproducing,parasitesOnPlants,2023/2025,https://www.inaturalist.org/observations/178242695|https://www.inaturalist.org/observations/313778255,
+alien-fungi-portugal-6,Mainland,PT,present,introduced,colonising,transportStowaway,2019/2025,https://www.inaturalist.org/observations/35045017|https://www.inaturalist.org/observations/328218878|doi.org/10.3390/f12101397,doi.org/10.3390/f12101397
+alien-fungi-portugal-7,Azores,PT,present,introduced,established,transportStowaway,2024/2025,https://www.inaturalist.org/observations/249735160|https://www.inaturalist.org/observations/326614208|doi.org/10.3390/f12101397,
+alien-fungi-portugal-8,Madeira,PT,present,introduced,reproducing,transportStowaway,2022/,https://www.inaturalist.org/observations/141177927|doi.org/10.3390/f12101397,
+alien-fungi-portugal-9,Mainland,PT,present,introduced,established,contaminantOnPlants,1991/,https://www.gbif.org/occurrence/1881931269,
